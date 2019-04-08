@@ -4,15 +4,15 @@
 
 ### Miembros del Grupo:
 
-*     Aïda Centelles
-*     Gonzalo Canales
+* Aïda Centelles
+* Gonzalo Canales
 
 ### Ficheros:
 
-    README.md: descripción del proyecto y los ficheros asociados.
-    embalses.py: Fichero python que contiene el codigo que realiza el web scraping. El programa extrae información del ministerio de transición ecológica, relativa a los embalses de toda españa.
-    main.py: Fichero python que contiene el programa princiapl
-    embalses.csv: Fichero plano que contiene la información extraída mediante el web scraping.
+* README.md: descripción del proyecto y los ficheros asociados.
+* embalses.py: Fichero python que contiene el codigo que realiza el web scraping. El programa extrae información del ministerio de transición ecológica, relativa a los embalses de toda españa.
+* main.py: Fichero python que contiene el programa princiapl
+* embalses.csv: Fichero plano que contiene la información extraída mediante el web scraping.
 
 El fichero contiene la siguiente información: Se extrae la siguiente información de cada embalse:
 

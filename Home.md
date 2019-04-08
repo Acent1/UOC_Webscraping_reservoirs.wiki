@@ -4,8 +4,8 @@
 
 ### Miembros del Grupo:
 
-    Aïda Centelles
-    Gonzalo Canales
+*     Aïda Centelles
+*     Gonzalo Canales
 
 ### Ficheros:
 

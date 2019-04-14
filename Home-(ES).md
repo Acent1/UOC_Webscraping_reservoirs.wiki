@@ -6,8 +6,8 @@
 
 ### Miembros del Grupo:
 
-* **G. Canales** - *MSc Data Science, UOC* - [CanalesG](https://github.com/canalesg)
-* **A. Centelles** - *MSc Data Science, UOC* - [ACent1](https://github.com/Acent1)
+* **G. Canales** - [CanalesG](https://github.com/canalesg)
+* **A. Centelles** - [ACent1](https://github.com/Acent1)
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/5e/Water_drop_001.jpg)

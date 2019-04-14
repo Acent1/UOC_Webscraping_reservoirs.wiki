@@ -7,14 +7,17 @@
 * Aïda Centelles
 * Gonzalo Canales
 
-### Ficheros:
+### Carpetas y ficheros:
 
+* Memoria_web_scraping_20190414.pdf
 * README.md: descripción del proyecto y los ficheros asociados.
-* embalses.py: Fichero python que contiene el codigo que realiza el web scraping. El programa extrae información del ministerio de transición ecológica, relativa a los embalses de toda españa.
-* main.py: Fichero python que contiene el programa princiapl
-* embalses.csv: Fichero plano que contiene la información extraída mediante el web scraping.
+* src (carpeta):
+** embalses.py: Fichero python que contiene el codigo que realiza el web scraping. El programa extrae información del ministerio de transición ecológica, relativa a los embalses de toda españa.
+** main.py: Fichero python que contiene el programa princiapl
+*data (carpeta):
+* embalses.csv: Fichero plano que contiene la información extraída mediante web scraping.
 
-El fichero contiene la siguiente información: Se extrae la siguiente información de cada embalse:
+El fichero embalses.csv contiene la siguiente información, que se extrae de cada embalse:
 
     * Nombre del embalse
     * Agua embalsada (HM3)

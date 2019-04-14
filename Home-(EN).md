@@ -19,7 +19,7 @@ _Source: Wikipedia_
 * **Memoria_web_scraping_20190414.pdf**: final document for the project
 * **README.md**: project and files description.
 * **src** (carpeta):
-  * **embalses.py**: Python file including code for web scraping. It extracts information from the Ministry, corresponding to all reservoirs in Spain.
+  * **embalses.py**: Python file including code for web scraping. It extracts information from the Spanish Ministry of Environment, corresponding to all reservoirs in Spain.
   * **main.py**: Python file with the main script for running the web scraping
 * **data**(carpeta):
   * **embalses.csv**: Plain file with extracted information with the web scraping code.

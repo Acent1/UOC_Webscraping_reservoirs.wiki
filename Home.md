@@ -9,13 +9,13 @@
 
 ### Carpetas y ficheros:
 
-* Memoria_web_scraping_20190414.pdf
+* Memoria_web_scraping_20190414.pdf: memoria de la práctica de Web scraping
 * README.md: descripción del proyecto y los ficheros asociados.
 * src (carpeta):
-** embalses.py: Fichero python que contiene el codigo que realiza el web scraping. El programa extrae información del ministerio de transición ecológica, relativa a los embalses de toda españa.
-** main.py: Fichero python que contiene el programa princiapl
-*data (carpeta):
-* embalses.csv: Fichero plano que contiene la información extraída mediante web scraping.
+  * embalses.py: Fichero python que contiene el codigo que realiza el web scraping. El programa extrae información del ministerio de transición ecológica, relativa a los embalses de toda españa.
+  * main.py: Fichero python que contiene el programa principal
+* data (carpeta):
+  * embalses.csv: Fichero plano que contiene la información extraída mediante web scraping.
 
 El fichero embalses.csv contiene la siguiente información, que se extrae de cada embalse:
 

@@ -1,11 +1,13 @@
 # Welcome to the UOC_Webscraping_reservoirs wiki!
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Embalses_desde_Gebara.JPG/1200px-Embalses_desde_Gebara.JPG)
+
 ## UOC_Webscraping_reservoirs
 
 ### Miembros del Grupo:
 
-* A. Centelles
-* G. Canales
+* **G. Canales** - *MSc Data Science, UOC* - [CanalesG](https://github.com/canalesg)
+* **A. Centelles** - *MSc Data Science, UOC* - [ACent1](https://github.com/Acent1)
 
 
 ***

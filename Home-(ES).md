@@ -1,7 +1,6 @@
-# Welcome to the UOC_Webscraping_reservoirs wiki!
+# Bienvenidos a la Wiki de UOC_Webscraping_reservoirs!
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Embalses_desde_Gebara.JPG/1200px-Embalses_desde_Gebara.JPG)
-Source: Wikipedia
+***
 
 ## UOC_Webscraping_reservoirs
 
@@ -11,7 +10,8 @@ Source: Wikipedia
 * **A. Centelles** - *MSc Data Science, UOC* - [ACent1](https://github.com/Acent1)
 
 
-***
+![](https://upload.wikimedia.org/wikipedia/commons/5/5e/Water_drop_001.jpg)
+_Source: Wikipedia_
 
 
 ### Carpetas y ficheros:
